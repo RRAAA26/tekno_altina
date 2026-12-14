@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC-komponenter</title>
+    <link rel="stylesheet" href="amal.style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="logo.png" alt="Logo" class="logo">
+        </a>
+        <h1>Teknologiforståelse</h1>
+    </header>
+
+    <div class="side">
+
+        <nav>
+            <h3>Navigasjon</h3>
+            <a href="amal.html">PC-komponenter →</a>
+            <a href="#">Nettverk →</a>
+            <a href="grid.html">GDPR →</a>
+        </nav>
+
+        <main>
+            <button onclick="vis()">Intro</button>
+            <div class="intro" id="introbox">
+                <h2>PC-komponenter</h2>
+
+                <p>
+                    En PC består av flere viktige komponenter som samarbeider for at datamaskinen
+                    skal fungere. Hver komponent har sin egen oppgave, og uten disse delene ville
+                    ikke PC-en fungert som den skal. Her skal jeg forklare de fire viktigste
+                    komponentene: CPU, RAM, grafikkort og hovedkort.
+                </p>
+            </div>
+
+            <div class="komponent-container">
+
+                <div class="komponent">
+                    <img src="CPU.jpg" alt="CPU">
+                    <h2>CPU – Prosessor</h2>
+
+                    <h3>Hva gjør den?</h3>
+
+                    <p>
+                        CPU står for Central Processing Unit og blir ofte kalt hjernen i datamaskinen.
+                        Den utfører instruksjoner, behandler informasjon og gjør beregninger som får
+                        programmene til å fungere. Når du åpner et program, skriver et dokument eller
+                        spiller et spill, er CPU-en med på å utføre oppgavene. Den bestemmer hvordan
+                        informasjon skal behandles og hjelper datamaskinen med å reagere på det du gjør.
+                        CPU-en arbeider med både små og store oppgaver gjennom hele tiden datamaskinen
+                        er på. Den kan for eksempel behandle informasjon når du åpner flere faner i
+                        nettleseren eller bruker et program. Hvor raskt CPU-en arbeider, har mye å si
+                        for hvor effektiv datamaskinen er. En kraftigere prosessor kan håndtere mer
+                        krevende oppgaver. CPU-en samarbeider også med RAM, grafikkortet og hovedkortet.
+                        Uten en prosessor ville datamaskinen ikke klart å utføre instruksjoner eller
+                        fungere på vanlig måte.
+                    </p>
+
+                    <h3>Hvordan fungerer den?</h3>
+
+                    <p>
+                        CPU-en fungerer ved å hente, tolke og utføre instruksjoner fra programmer.
+                        Først henter den informasjonen den trenger fra minnet. Deretter tolker den
+                        instruksjonene for å forstå hva den skal gjøre. Etter dette utfører den
+                        oppgaven ved å behandle informasjon eller gjøre beregninger. Denne prosessen
+                        skjer svært raskt og gjentas hele tiden mens datamaskinen er i bruk. CPU-en
+                        har flere kjerner som kan arbeide med forskjellige oppgaver samtidig. Dette
+                        gjør det lettere å bruke flere programmer på samme tid. Hastigheten til
+                        prosessoren måles i hertz, og moderne prosessorer måles vanligvis i gigahertz
+                        (GHz). Klokkefrekvensen forteller hvor mange arbeidssykluser prosessoren kan
+                        utføre per sekund. Antall kjerner og prosessorens oppbygning påvirker også
+                        hvor godt den fungerer. Intel og AMD er to kjente produsenter av prosessorer.
+                    </p>
+                </div>
+
+                <div class="komponent">
+                    <img src="RAM.jpg" alt="RAM">
+                    <h2>RAM – Arbeidsminne</h2>
+
+                    <h3>Hva gjør den?</h3>
+
+                    <p>
+                        RAM står for Random Access Memory og er datamaskinens arbeidsminne.
+                        Det brukes til å lagre informasjon som datamaskinen trenger akkurat
+                        mens den er i bruk. Når du åpner et program, blir informasjonen
+                        programmet trenger, lagt inn i RAM. Dette gjør at CPU-en raskt kan få
+                        tilgang til informasjonen. RAM gjør det også mulig å ha flere
+                        programmer åpne samtidig. For eksempel kan du bruke en nettleser,
+                        skrive et dokument og høre på musikk samtidig. Jo mer RAM datamaskinen
+                        har, desto mer informasjon kan den ha tilgjengelig på samme tid.
+                        Hvis datamaskinen har for lite RAM, kan den bli tregere når du bruker
+                        mange programmer. RAM er derfor viktig for at datamaskinen skal fungere
+                        effektivt. Det er viktig å vite at RAM ikke lagrer informasjon permanent.
+                        Når datamaskinen slås av, forsvinner informasjonen som ligger i RAM.
+                        Bilder, dokumenter og andre filer lagres i stedet på en SSD eller harddisk.
+                    </p>
+
+                    <h3>Hvordan fungerer den?</h3>
+
+                    <p>
+                        Når du starter et program, blir informasjon hentet fra lagringen og lagt
+                        inn i RAM. CPU-en kan deretter hente denne informasjonen raskt når den
+                        skal utføre oppgaver. RAM er mye raskere å få tilgang til enn en vanlig
+                        harddisk eller SSD. Dette gjør at datamaskinen slipper å hente den samme
+                        informasjonen fra lagringen hele tiden. RAM fungerer som et midlertidig
+                        arbeidsområde der informasjon ligger klar til bruk. Når du bytter mellom
+                        programmer, kan RAM holde informasjonen tilgjengelig slik at du lettere
+                        kan fortsette der du slapp. Hvis RAM blir full, kan datamaskinen måtte
+                        bruke lagringen som ekstra minne. Dette kan gjøre at enkelte programmer
+                        reagerer saktere. RAM måles vanligvis i gigabyte (GB), for eksempel 8 GB,
+                        16 GB eller 32 GB. Hvor mye RAM man trenger, kommer an på hva man bruker
+                        datamaskinen til. En PC som brukes til spilling eller videoredigering,
+                        trenger ofte mer RAM enn en PC som bare brukes til enkle oppgaver.
+                    </p>
+                </div>
+
+                <div class="komponent">
+                    <img src="Skjermbilde 2026-11-01 140225.png" alt="Grafikkort">
+                    <h2>Grafikkort – GPU</h2>
+
+                    <h3>Hva gjør den?</h3>
+
+                    <p>
+                        GPU står for Graphics Processing Unit og er komponenten som hovedsakelig
+                        arbeider med grafikk. Den hjelper datamaskinen med å lage og vise bilder,
+                        videoer, animasjoner og grafikk på skjermen. GPU-en er spesielt viktig når
+                        man spiller dataspill, fordi spill ofte inneholder mange detaljerte bilder
+                        og bevegelser. Den brukes også i programmer for bildebehandling,
+                        videoredigering og 3D-modellering. Mens CPU-en håndterer mange forskjellige
+                        typer oppgaver, er GPU-en spesielt laget for å utføre mange
+                        grafikkberegninger samtidig. Dette gjør den effektiv til oppgaver som
+                        krever mye grafikk. Det finnes datamaskiner med integrert grafikk, der
+                        grafikkfunksjonen er bygget inn i prosessoren. Andre datamaskiner har et
+                        eget grafikkort som kan gi bedre ytelse i krevende spill og programmer.
+                        Mange egne grafikkort har også et eget minne som kalles VRAM. Dette minnet
+                        brukes til å lagre grafikkdata som GPU-en trenger. NVIDIA og AMD er to
+                        kjente produsenter av grafikkort.
+                    </p>
+
+                    <h3>Hvordan fungerer den?</h3>
+
+                    <p>
+                        GPU-en fungerer ved å utføre mange beregninger som trengs for å lage
+                        bilder på skjermen. Når du for eksempel spiller et spill, må datamaskinen
+                        behandle informasjon om figurer, omgivelser, lys og bevegelser. GPU-en
+                        hjelper med å gjøre denne informasjonen om til bilder som skjermen kan
+                        vise. Den kan utføre mange lignende beregninger samtidig, noe som gjør
+                        den godt egnet til grafikkarbeid. GPU-en samarbeider med CPU-en, som
+                        sender informasjon om hva som skal behandles. Deretter arbeider GPU-en
+                        med grafikken og sender resultatet videre slik at det kan vises på
+                        skjermen. På egne grafikkort finnes det ofte VRAM, som står for Video
+                        Random Access Memory. VRAM brukes til å lagre blant annet bilder,
+                        teksturer og annen grafikkdata. Hvis et grafikkort har for lite VRAM
+                        til en oppgave, kan det påvirke ytelsen. Grafikkortets kapasitet har
+                        derfor mye å si for hvor godt krevende spill og programmer fungerer.
+                        Integrert grafikk bruker vanligvis datamaskinens vanlige RAM, mens et
+                        eget grafikkort ofte har sitt eget minne.
+                    </p>
+                </div>
+
+                <div class="komponent">
+                    <img src="Skjermbilde 2026-11-01 140237.png" alt="Hovedkort">
+                    <h2>Hovedkort – Motherboard</h2>
+
+                    <h3>Hva gjør den?</h3>
+
+                    <p>
+                        Hovedkortet er det store kretskortet som kobler sammen de viktigste
+                        komponentene i datamaskinen. Det gjør at CPU, RAM, GPU og andre deler
+                        kan kommunisere med hverandre. Uten hovedkortet ville ikke komponentene
+                        kunne samarbeide på riktig måte. Hovedkortet har egne plasser der
+                        forskjellige komponenter kan monteres. CPU-en plasseres i en egen
+                        sokkel, mens RAM settes inn i egne minnespor. Mange hovedkort har også
+                        tilkoblinger for lagringsenheter som SSD og harddisk. I tillegg har det
+                        porter som brukes til å koble til tastatur, mus, skjerm og andre enheter.
+                        Hovedkortet sørger for at informasjon kan sendes mellom de forskjellige
+                        delene av datamaskinen. Det fordeler også strøm til komponentene gjennom
+                        tilkoblingene fra strømforsyningen. Hvilket hovedkort man velger,
+                        påvirker hvilke prosessorer, minnebrikker og andre komponenter man kan
+                        bruke. Derfor er det viktig at hovedkortet passer sammen med resten av
+                        delene i PC-en.
+                    </p>
+
+                    <h3>Hvordan fungerer den?</h3>
+
+                    <p>
+                        Hovedkortet fungerer som et sentralt sted der alle komponentene kobles
+                        sammen. Når datamaskinen er slått på, kan komponentene sende og motta
+                        informasjon gjennom forbindelsene på hovedkortet. CPU-en bruker disse
+                        forbindelsene til å kommunisere med RAM og andre deler. RAM gjør
+                        informasjon tilgjengelig for prosessoren når den trenger den.
+                        Grafikkortet kobles også til hovedkortet slik at det kan motta
+                        informasjon fra resten av datamaskinen. Hovedkortet har forskjellige
+                        tilkoblinger og spor som er laget for bestemte komponenter. Det har
+                        også en del som kalles brikkesett, som hjelper med å styre
+                        kommunikasjonen mellom ulike deler av PC-en. Hovedkort finnes i flere
+                        størrelser, blant annet ATX og Micro-ATX. Størrelsen kan påvirke hvor
+                        mange komponenter og tilkoblinger det er plass til. Det er viktig å
+                        velge et hovedkort som passer til prosessoren og de andre delene man
+                        ønsker å bruke. Hovedkortet har også BIOS eller UEFI, som hjelper
+                        datamaskinen med å starte opp og kontrollere maskinvaren.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="samarbeid">
+                <h2>Hvordan komponentene samarbeider</h2>
+
+                <p>
+                    CPU, RAM, GPU og hovedkort har forskjellige oppgaver, men de er avhengige
+                    av hverandre for at datamaskinen skal fungere. CPU-en behandler informasjon
+                    og utfører instruksjonene som programmene trenger. RAM holder informasjonen
+                    som brukes akkurat nå, slik at prosessoren raskt kan få tilgang til den.
+                    GPU-en behandler grafikken og hjelper med å vise bilder og videoer på
+                    skjermen. Hovedkortet kobler alle komponentene sammen og gjør det mulig
+                    for dem å kommunisere.
+                </p>
+
+                <p>
+                    Når du for eksempel starter et dataspill, samarbeider alle disse delene.
+                    CPU-en behandler instruksjonene fra spillet, mens RAM holder informasjonen
+                    spillet trenger tilgjengelig. GPU-en arbeider med å lage grafikken som
+                    vises på skjermen. Samtidig sørger hovedkortet for at informasjon kan
+                    sendes mellom komponentene.
+                </p>
+
+                <div class="likning">
+                    <div>
+                        <img src="cpu.jpg" alt="CPU">
+                        <p>CPU</p>
+                    </div>
+
+                    <h2>+</h2>
+
+                    <div>
+                        <img src="ram.jpg" alt="RAM">
+                        <p>RAM</p>
+                    </div>
+
+                    <h2>+</h2>
+
+                    <div>
+                        <img src="Skjermbilde 2026-11-01 140225.png" alt="GPU">
+                        <p>GPU</p>
+                    </div>
+
+                    <h2>+</h2>
+
+                    <div>
+                        <img src="Skjermbilde 2026-11-01 140237.png" alt="Hovedkort">
+                        <p>Hovedkort</p>
+                    </div>
+
+                    <h2>=</h2>
+
+                    <div>
+                        <img src="pc.jpg" alt="Fungerende PC">
+                        <p>En fungerende PC</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="konklusjon">
+                <h2>Konklusjon</h2>
+                <p>
+                    Alle PC-komponentene har forskjellige oppgaver, men sammen gjør de at datamaskinen fungerer.
+                </p>
+            </div>
+
+        </main>
+
+    </div>
+
+    <footer>
+        <p>Laget av Altina Lusnjani, 1IMC</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

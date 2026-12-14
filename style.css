@@ -1,0 +1,115 @@
+body {
+    margin: 5px;
+    background-color: rgb(97, 181, 254);
+    color: rgb(20, 65, 105);
+    font-family: Georgia;
+}
+
+header {
+    background-color: rgb(134, 198, 255);
+    text-align: center;
+    padding: 10px;
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.side {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+    min-height: 740px;
+}
+
+nav {
+    background-color: rgb(82, 174, 255);
+    padding: 15px;
+}
+
+nav h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+nav a {
+    display: block;
+    background-color: rgb(190, 224, 255);
+    color: rgb(20, 65, 105);
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+main {
+    background-color: rgb(97, 181, 254);
+    padding: 10px;
+}
+
+.velkommen {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(20, 65, 105);
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.velkommen h2 {
+    font-size: 32px;
+    margin-top: 5px;
+}
+
+.velkommen p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.kort-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.kort {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(31, 130, 220);
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.kort img {
+    width: 100%;
+    height: 195px;
+    border-radius: 8px;
+}
+
+.kort h2 {
+    font-size: 24px;
+}
+
+.kort p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.lesmer {
+    display: block;
+    color: purple;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+footer {
+    background-color: rgb(31, 150, 255);
+    padding: 5px 15px;
+    color: rgb(20, 65, 105);
+}

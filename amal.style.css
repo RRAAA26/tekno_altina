@@ -1,0 +1,177 @@
+body {
+    margin: 5px;
+    background-color: rgb(97, 181, 254);
+    color: rgb(20, 65, 105);
+    font-family: Georgia;
+}
+
+header {
+    background-color: rgb(134, 198, 255);
+    text-align: center;
+    padding: 5px;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.side {
+    display: grid;
+    grid-template-columns: 175px 1fr;
+}
+
+nav {
+    background-color: rgb(82, 174, 255);
+    padding: 15px;
+}
+
+nav h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+nav a {
+    display: block;
+    background-color: rgb(190, 224, 255);
+    color: rgb(20, 65, 105);
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+main {
+    background-color: rgb(97, 181, 254);
+    padding: 10px;
+}
+
+.intro {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(31, 130, 220);
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.intro h2 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.komponent-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.komponent {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(31, 130, 220);
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.komponent img {
+    width: 100%;
+    height: 150px;
+    border-radius: 8px;
+}
+
+.komponent h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 8px;
+}
+
+.komponent h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.komponent p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+.samarbeid {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(31, 130, 220);
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.samarbeid h2 {
+    font-size: 24px;
+    margin-top: 5px;
+}
+
+.samarbeid p {
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.likning {
+    display: grid;
+    grid-template-columns: 1fr 35px 1fr 35px 1fr 35px 1fr 35px 1fr;
+    align-items: center;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.likning img {
+    width: 100%;
+    height: 80px;
+}
+
+.likning p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.likning h2 {
+    color: rgb(31, 130, 220);
+    font-size: 30px;
+}
+
+.konklusjon {
+    background-color: rgb(190, 224, 255);
+    border: 2px solid rgb(31, 130, 220);
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.konklusjon h2 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.konklusjon p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+footer {
+    background-color: rgb(31, 150, 255);
+    padding: 5px 15px;
+    color: rgb(20, 65, 105);
+}
